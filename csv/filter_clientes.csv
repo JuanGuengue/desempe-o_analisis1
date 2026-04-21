@@ -1,0 +1,101 @@
+id_cliente,nombre,ciudad,pais
+ada85bdb-8e3e-402d-b458-bba59550ab37,Marta,Sinop,Brazil
+bb0f560d-67aa-4c2a-9502-fb0fb8a112f7,Laurie,Irvine,United States
+a6f9c38a-7128-4e8e-a49a-9782744ddba5,Shraddha,Rampur,India
+3bcc86ca-3b38-4dcc-8662-cb11d634602a,Yael,Hezingen,Netherlands
+ee225739-10c5-4735-a99f-e629cfc87bec,Suzy,Westminster,United Kingdom
+207b0f0c-ef52-44dd-b9cb-f4977f5b18fe,Adam,Maidstone,Canada
+e25578ef-6f7d-49a0-8e6a-ddbd826d7dcd,Giordano,Ameide,Netherlands
+1187de09-2a5e-4090-981d-5edd9abcf82e,ThaÃ¯s,Brest,France
+270c5946-e2e5-4b3f-8d3a-2610db6d84e2,Matilda,Sastamala,Finland
+1dcf8c8a-b0d5-4d06-a41a-27d018907605,Jesus,Alicante,Spain
+57e24893-8132-4dee-86af-ed0e72f66d83,Dario,Le Vaud,Switzerland
+6eacf79f-ca29-4055-9f6c-1f5b0cac165a,Susan,Shepparton,Australia
+e4faeebb-3434-43b8-9644-491d1264a0b1,Michael,Upper Hutt,New Zealand
+59b78c45-fd8f-4428-b394-dda7da5e2ebf,Marito,Campos dos Goytacazes,Brazil
+aabf9c9a-f659-4bf6-9c41-77039f9075b5,Martina,Derazhnya,Ukraine
+c5c04c93-dda3-46cc-81b7-cd6c3996b217,Jerry,Australian Capital Territory,Australia
+76cc0b09-f636-40cb-9918-59b7540230e4,Lily,Mackay,Australia
+368de8a2-b91c-4e4d-bc1c-5a9277325019,Louka,Courbevoie,France
+0a0465d5-12bb-4981-8467-536dfaa10632,Olivier,Carleton,Canada
+b369c87f-0ebf-409c-a398-2d95ac082bd4,Deepika,Amroha,India
+acc7a75e-8d0f-492c-99ea-44f0ccccd3f5,Mille,Sundby,Denmark
+b4d19f6c-35d4-43c7-b442-878f1033b1bd,Kelly,Stevenage,United Kingdom
+ef5003f2-1c08-4503-be6c-a4b633eb1739,Blake,Cochrane,Canada
+e2438f06-7242-4cac-932c-734290f15c21,Liese,Ingen,Netherlands
+f5ddd5ce-e700-46bc-a53d-00ae0d942cc7,Leonardo,Los Ocotes,Mexico
+c8039f41-31af-4503-8f2b-31c6e43b4157,Hana,Loenga,Netherlands
+698729ec-6c91-4a9d-abfe-9c2b70ed0c30,Derek,Cairns,Australia
+58cf1933-2734-4a47-8471-10a8edf3ba3d,AndrÃ©s,GoiÃ¢nia,Brazil
+df805dad-c589-4dfe-9b53-370fa57b5d79,Travis,Cardiff,United Kingdom
+4fbc5cad-eee8-4abe-8c3a-49940a2581e6,JerÃ³nimo,San JuliÃ¡n,Mexico
+245e7eac-5068-4f5d-a160-07047e119fc1,Rolf,Ranemsletta,Norway
+56bb07fe-322e-4d64-b726-a06cf1a33d31,Marius,Jerslev Sj,Denmark
+e26a0e94-bf6e-4827-8c11-68145b6bd8ac,Samantha,Porirua,New Zealand
+71ebc0b6-5620-4045-811f-8fafb668f890,Melvin,Lichfield,United Kingdom
+bdd5a553-f66c-4c4a-a26a-7289cf4bd604,Anthony,Langset,Norway
+e3819e9c-14b0-4363-ad26-4f85a056e824,Minttu,KimitoÃ¶n,Finland
+327e5c0f-52ea-45b8-bc1a-34b27618a952,Jimi,Sauvo,Finland
+89b09451-5119-4857-8e2c-175a9c8d27ab,Blake,Timaru,New Zealand
+bacf9da3-69dc-4247-aa04-b9f0963d3c34,Amol,Parbhani,India
+b76b20a8-d5cc-4b2e-859c-efaa5a7698b6,Marialda,Novo Hamburgo,Brazil
+d8057132-614d-40ca-a202-a47867a8f307,Matteo,Paris,France
+edd6af4b-a561-4433-8768-055dbcd63d8d,Sanni,Naantali,Finland
+122d4daa-1b3c-495b-9349-8b4e624a304e,Ray,Bowral,Australia
+db485564-e325-48a5-b673-f0103be374f0,Agapiya,Mirnograd,Ukraine
+8b3770ea-79c7-426d-a527-15df4ba3f876,Fabio,AsniÃ¨res-sur-Seine,France
+7c7a12b7-7677-4c43-9100-89f82678a2c2,Gertraud,MÃ¶rfelden-Walldorf,Germany
+706a1067-f90b-4785-b5cf-c145661f2e81,Esma,BalÄ±kesir,Turkey
+c0541fbb-a35a-45fb-af73-6a69c4dca272,Isabel,Sevilla,Spain
+6a642be0-f8e9-4a18-9db5-df347ed58c57,Louison,Angers,France
+14f3acc9-4cce-4661-b1b5-74f3a7cfe31e,Marie-Christine,Zuid-Beijerland,Netherlands
+f25b4568-a906-4fe3-a5f5-396e1eafd646,Mathias,Assens,Denmark
+0e157cdd-e80b-4d1f-b445-aa2db1c698a0,Elias,Hankasalmi,Finland
+5a712bf6-dc88-436e-83fe-549a3d74578b,Samantha,Norderhov,Norway
+58393c91-ec12-4140-af6c-2b5c4495cbf7,Zoraida,Porto Seguro,Brazil
+82eb6ceb-2705-422e-8f64-cb780252edaa,Lois,Edison,United States
+7155da9f-6780-4788-9eb0-cdba6653b281,ØªØ§Ø±Ø§,Ø³ÙÙØ¯Ø¬,Iran
+52c8e333-11d2-42c8-b3eb-18db989e3122,Katrina,Nieuwleusen,Netherlands
+76484efd-0f41-4bd8-b98a-16a8d99cf567,Ø³ÛÙØ§,Ø¨ÙØ¯Ø±Ø¹Ø¨Ø§Ø³,Iran
+0cad4bbb-5a13-4c24-95f5-10d0aedc96d4,Beertje,Oterleek,Netherlands
+7ce88537-6534-4b90-9255-c729a9bfcd1c,Jasmina,BaÄ,Serbia
+2e4d6b2a-72fc-43a9-a0fe-592e353f39e5,Kadir,Kayseri,Turkey
+3ba51e86-2712-4888-82cd-087cf839204c,Blake,Westport,Canada
+fb33ae87-98c8-4d7c-b29a-f97344eb1181,Sigrun,Vuku,Norway
+f5034e67-24d2-4a94-8442-259b1e7981ee,Rebecca,Mackay,Australia
+c0079c22-bba8-42fc-9adc-e9121277554d,Ø¢ÛÙØ§Ø²,ÙØ±ÚÚ©,Iran
+a78a0d56-242c-4014-a6a9-0ae96051833a,Lucas,Oranmore,Ireland
+06ee1d77-3ec6-42f7-b312-1418e514c423,AldaÃ­r,Rio Claro,Brazil
+41ed5bd4-fa52-416d-bb7f-89533d3a07c0,Vedat,Zonguldak,Turkey
+8cb0abc7-3a76-4943-9fed-d5883f3749f6,Budivoy,Nadvirna,Ukraine
+92945be2-7e14-4731-a056-3573025be55a,Laura,Haslev,Denmark
+d5f0bcb0-6772-49da-99be-c11713810679,Hailey,Red Rock,Canada
+d0d08e65-4183-4c1c-8f9b-cc2d92b7b4c3,Maddison,Auckland,New Zealand
+2cc6a77a-583b-4ea2-9864-23b5f5f1a737,BelÃ©n,Palma de Mallorca,Spain
+c3a36c86-2ccd-4995-b091-aafa4cb1cf83,Marcos,EstaciÃ³n San Diego,Mexico
+156560db-37a4-42b4-8fcd-34d70f62eb71,Zeferina,Santana,Brazil
+4b479ec4-25d3-4ca1-b249-dcd7ef5a4f49,ÃmÃ¼r,Antalya,Turkey
+7a7e0bcb-c67d-4dcc-adbd-d5baeb8bf60c,Bernice,Santa Ana,United States
+3b6c466a-d000-4644-a4a4-996e472962a6,Gene,Jipsingboertange,Netherlands
+17e02f48-5b31-4a3e-8324-17f59202b794,Kent,Dungarvan,Ireland
+6af42714-301f-4d3c-b75e-74db576395c4,Amaury,Clermont-Ferrand,France
+b3405d4b-f5a0-4a24-8373-b3bafb0fef82,Aubin,Tours,France
+776058a3-8565-4321-95f4-14ce90f1e637,Simon,Trout Lake,Canada
+a8dc4e10-0790-4749-a8a4-3341890182d2,Siddharth,Kakinada,India
+6b6b97a9-8b9a-4a9e-ba3b-9b70e6cc7a7e,Ceylan,Artvin,Turkey
+daf363a7-4520-4143-a08b-7bf14f743f05,Rodrigo,Barcelona,Spain
+e76e843d-813c-41d9-a245-e8f13fbb4233,Mercedes,GijÃ³n,Spain
+21fe1f68-535a-4c69-8078-c543806ede5c,Lily,Cashel,Ireland
+e875b9b5-4b15-48bd-ab5c-120956d5c2cd,Cvitan,Lebedin,Ukraine
+32ad7357-a11f-4831-b2b8-e87d46d9eea8,Romeo,NordvÃ¥gen,Norway
+c0d5be39-0b7b-4eb3-a740-b56ad04bb286,Ross,Bunbury,Australia
+1420db8b-8713-434b-b063-191caa047b93,Ãmit,KÄ±rklareli,Turkey
+3caf8f57-f21e-45af-8888-34ec517f4c32,Eemil,Hanko,Finland
+c365cee5-6ee8-462a-a61d-a8efe5f7e284,Jonathan,Frederiksberg,Denmark
+d3dc5dd5-ab20-49be-a37f-b7be26631459,MÃ³nica,JalcocotÃ¡n,Mexico
+081e85ac-9543-4716-b66f-4decaaf3ba5d,Ú©ÙØ±ÙØ´,Ø§Ø±Ø¯Ø¨ÛÙ,Iran
+b8b3ae10-7c3d-4182-bae3-ea7f8510d4af,Arya,Spetalen,Norway
+057fdda3-9682-4e5c-9a9a-2686d14f80f1,Drago,GadÅ¾in Han,Serbia
+2887e984-2395-4776-b0d2-ffb8661eec29,Christina,Passage West,Ireland
+86674d0b-01c8-49b7-b783-6bfee2bbed33,Alexandra,HamnÃ¥s,Norway
+c2dcc55a-612d-40a4-86c5-3a52a73e910d,Micaela,Ixcamilpa,Mexico

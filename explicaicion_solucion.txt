@@ -1,0 +1,17 @@
+que problemas se encontraron?
+tener 3 fuentes de informacion con diferentes con una estructura diferente dificulto la depuracion de las tablas porque requerian diferentes soluciones , muchos datos anidados, error de encoding, duplicidad de datos y problemas de integridad.
+
+desiciones tomadas:
+se normalizaron los datos, se uso el ID real de las ventas para mantener integridad, uso de dataframe para la capa de transformacion, y se separo la informacion en tablas diferentes
+
+como se estructuro la informacion: 
+se crearon 4 tablas, 3 de dimesion y 1 de hechos, clientes,productos,paises y en ventas tenemos toda la data cuantificable
+
+justificacion:
+se utilizo un modelo relacion simple y claro
+separacion de dimensiones y hechos
+uso de claves reales originales
+transformacion previa a la carga
+se mantuvo la calidad de los datos
+
+Se implementó un flujo ETL donde los datos fueron extraídos, transformados y cargados a una base de datos relacional, asegurando consistencia, integridad y estructura adecuada para análisis posterior.
